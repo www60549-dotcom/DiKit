@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiKit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-theme="dark">
+    <div class="bg-scene" aria-hidden="true">
+        <div class="triangle triangle-1" data-depth="18"><div class="triangle-shape"></div></div>
+        <div class="triangle triangle-2" data-depth="28"><div class="triangle-shape"></div></div>
+        <div class="triangle triangle-3" data-depth="22"><div class="triangle-shape"></div></div>
+        <div class="triangle triangle-4" data-depth="34"><div class="triangle-shape"></div></div>
+        <div class="triangle triangle-5" data-depth="16"><div class="triangle-shape"></div></div>
+        <div class="triangle triangle-6" data-depth="26"><div class="triangle-shape"></div></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">DiKit</div>
+            <nav class="nav">
+                <a href="#about" data-i18n="navAbout">О нас</a>
+                <a href="#services" data-i18n="navServices">Услуги</a>
+                <a href="#contact" data-i18n="navContacts">Контакты</a>
+            </nav>
+            <div class="toolbar">
+                <button class="tool-button" id="themeToggle" type="button" data-i18n="themeButton">Светлая тема</button>
+                <button class="tool-button" id="langToggle" type="button">EN</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-copy">
+                    <p class="eyebrow">Python + HTML + CSS</p>
+                    <h1 data-i18n="heroTitle">Современный сайт для колледжа информационных технологий</h1>
+                    <p class="hero-text" data-i18n="heroText">
+                        Учебный лендинг, где Python запускает сайт, HTML собирает структуру,
+                        а CSS отвечает за стиль, анимации и современную подачу.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button primary" href="#services" data-i18n="heroPrimary">Посмотреть услуги</a>
+                        <a class="button secondary" href="#about" data-i18n="heroSecondary">О нас</a>
+                    </div>
+                </div>
+
+                <div class="hero-panel">
+                    <div class="stat-card">
+                        <span class="stat-label" data-i18n="statStackLabel">Стек</span>
+                        <strong>Flask</strong>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label" data-i18n="statMarkupLabel">Разметка</span>
+                        <strong>HTML5</strong>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label" data-i18n="statStylesLabel">Стили</span>
+                        <strong>CSS3</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features" id="services">
+                <article class="feature-card">
+                    <h2 data-i18n="service1Title">Обучаем программированию</h2>
+                    <p data-i18n="service1Text">Помогаем освоить Python, алгоритмы, базовую логику приложений и разработку учебных проектов шаг за шагом.</p>
+                </article>
+                <article class="feature-card">
+                    <h2 data-i18n="service2Title">Учим веб-разработке</h2>
+                    <p data-i18n="service2Text">Показываем, как создавать сайты на HTML и CSS, строить адаптивные интерфейсы и улучшать их анимацией.</p>
+                </article>
+                <article class="feature-card">
+                    <h2 data-i18n="service3Title">Даем практику</h2>
+                    <p data-i18n="service3Text">Делаем упор на реальные задания, проектную работу и навыки, которые пригодятся будущим IT-специалистам.</p>
+                </article>
+            </section>
+
+            <section class="about" id="about">
+                <div>
+                    <p class="section-label" data-i18n="aboutLabel">О нас</p>
+                    <h2 data-i18n="aboutTitle">Колледж информационных технологий</h2>
+                </div>
+                <p class="about-intro" data-i18n="aboutIntro">
+                    Мы представляем современный колледж информационных технологий. В основу этого блока легли открытые данные с официального сайта:
+                    там колледж описывает себя как сильную IT-площадку с акцентом на веб-разработку, программное обеспечение, информационную безопасность,
+                    практическое обучение, современные аудитории и подготовку к реальной цифровой профессии.
+                </p>
+                <div class="about-grid">
+                    <div class="about-item">
+                        <span>1</span>
+                        <p data-i18n="aboutPoint1">Основные направления включают веб-разработку, программное обеспечение и системы информационной безопасности.</p>
+                    </div>
+                    <div class="about-item">
+                        <span>2</span>
